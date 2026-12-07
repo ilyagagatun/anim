@@ -1,0 +1,29 @@
+.grave {
+  animation: grave-frames 1.2s steps(1, end) infinite;
+}
+
+@keyframes grave-frames {
+  0%,
+  24.999% {
+    background-position: 0 0%;
+  }
+
+  25%,
+  49.999% {
+    background-position: 0 33.3333%;
+  }
+
+  50%,
+  74.999% {
+    background-position: 0 66.6667%;
+  }
+
+  75%,
+  99.999% {
+    background-position: 0 100%;
+  }
+
+  100% {
+    background-position: 0 0%;
+  }
+}
